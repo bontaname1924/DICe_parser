@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this release when using RunCam in research or teaching. Cite DICe separately when used."
+type: software
+title: "DICe_parser: RunCam K19 for digital image correlation"
+authors:
+  - name: "Bontaname"
+    website: "https://github.com/bontaname1924"
+version: "K19"
+date-released: 2026-12-21
+repository-code: "https://github.com/bontaname1924/DICe_parser"
+url: "https://github.com/bontaname1924/DICe_parser/releases/tag/k19"
+license: GPL-3.0-only
+keywords:
+  - digital image correlation
+  - experimental mechanics
+  - strain measurement
+  - image acquisition

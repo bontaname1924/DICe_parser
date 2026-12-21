@@ -1,0 +1,3 @@
+# Camera setup and image processing. Install the matching VmbPy wheel separately.
+numpy
+opencv-python
